@@ -64,6 +64,12 @@ Privacy
 ---
 Cronologia delle versioni
 Le versioni più recenti sono in alto.
+3.7
+- Correzione bug versione precedente.
+3.6
+- Implementazione scansioni ed importazione documenti.
+3.5
+- Controllo aggiornamenti automatici APP. Ogni giorno l'app fa un controllo per verificare gli aggiornamenti e li scarica in automatico senza cancellare i dati. Inoltre è possibile verificare dal menu info la presenza di eventuali aggiornamenti.
 3.4
 - Corretto: la versione firmata (quella da installare) si chiudeva subito dopo l'apertura. Spenta un'impostazione di ottimizzazione che rovinava una parte del codice. Nessuna novità per l'utente: è la versione da installare al posto della 3.3.
 3.3
