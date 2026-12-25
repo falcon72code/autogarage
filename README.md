@@ -1,4 +1,4 @@
-🚗 AutoGarage
+🚗 MYPersonalGarage
 Il gestore dei veicoli di famiglia, pensato per le famiglie italiane.
 Tiene d'occhio bollo, revisione, assicurazione e tagliando di tutte le auto, ti avvisa prima delle scadenze e calcola quanto consumi e quanto spendi davvero.
 App per Android, gratuita per un veicolo. Tutti i dati restano sul tuo telefono.
